@@ -58,7 +58,8 @@ Saving the same draft record does not necessarily create another version on
 every save. A new record receives the next version number; saving the existing
 latest record preserves its version number.
 
-Publishing performs validation first. If validation succeeds, Elsa:
+Publishing performs validation first. See [Workflow Validation](workflow-validation.md)
+for custom rules and runtime input checks. If validation succeeds, Elsa:
 
 1. clears `IsLatest` and `IsPublished` on the previous latest/published
    records;
